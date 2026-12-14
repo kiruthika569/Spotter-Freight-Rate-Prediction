@@ -1,0 +1,80 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches and artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+.secrets
+
+# Confidential assessment datasets, attachments, and personal submission docs
+data/*.csv
+train-test.csv
+validation.csv
+validation-predictions-template.csv
+december-chart-inputs.csv
+freight-rate-ml-assessment-1-.pdf
+*.pdf
+*.csv
+!requirements.txt
+reports/*loom*
+reports/*interview*
+reports/*submission*
+reports/final_summary.md
+
+# Temporary files and OS artifacts
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated model binaries and scorer/output artifacts (keep directory structure if needed)
+scorer_results/
+outputs/
+models/*.joblib
+models/*.pkl
+models/*.cbm
+models/*.json
+catboost_info/
+
+# Allow December chart
+!scorer_results/
+scorer_results/*
+!scorer_results/candidate_december.png
